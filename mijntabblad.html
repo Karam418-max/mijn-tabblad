@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mijn Tabblad</title>
+<style>
+:root{--bg1:#0f172a;--bg2:#0b1220;--accent:#ff4757}
+html,body{height:100%;margin:0}
+body{
+font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+display:flex;align-items:center;justify-content:center;
+background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.03), transparent 15%), linear-gradient(135deg,var(--bg1),var(--bg2));
+color:#ffffff;text-align:center;padding:2rem;
+}
+.card{max-width:820px;width:100%;padding:3rem;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+h1{font-size:clamp(2rem,4vw,3rem);margin:0 0 1rem}
+.button{display:inline-block;margin-top:1.25rem;padding:14px 28px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--accent);color:white;box-shadow:0 6px 18px rgba(255,71,87,0.18);transition:transform .08s ease}
+.button:active{transform:translateY(1px)}
+.small{opacity:0.85;font-size:0.95rem;margin-top:0.5rem}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>You have been phished</h1>
+<a class="button" href="https://www.fifa.com/the-best-fifa-football-awards/puskas-award" target="_blank" rel="noopener noreferrer">Confirm Attendance – Puskás Award 2025</a>
+<div class="small">Klik op de knop om de link in een nieuw tabblad te openen.</div>
+</div>
+</body>
+</html>
